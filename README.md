@@ -6,21 +6,26 @@ My interests include IT support, automation, Linux, networking, and cybersecurit
 
 I enjoy understanding how systems work, troubleshooting problems, and finding practical solutions within limitations.
 
-## Current project
+## Projects
 
-### AI-Assisted Personal Expense Tracker
+### AI-Assisted Personal Expense Tracker — LINE Edition
 
-A personal expense-tracking tool built with:
+My current personal expense-tracking system, developed from the original Telegram version.
 
-- Google Apps Script
-- Google Sheets
-- Telegram Bot API
-- Gemini API
-- JavaScript
+- LINE Messaging API, Cloudflare Workers, Queues, and D1
+- Google Apps Script, Google Sheets, Gemini API, and JavaScript
+- Asynchronous event processing, duplicate-event handling, and post-write verification
+- Separate mobile-friendly ledger viewer for balances and transaction history
 
-The project allows expense messages sent through Telegram to be analyzed and saved as structured data in Google Sheets.
+This project reflects my experience with API integration, troubleshooting, system reliability, and improving an existing workflow through iterative development.
 
-🔗 [View the project](https://github.com/seanlee-tw/ai-expense-tracker)
+🔗 [View the LINE edition](https://github.com/seanlee-tw/ai-expense-tracker-line)
+
+### AI-Assisted Personal Expense Tracker — Telegram Edition
+
+The original lightweight expense-tracking bot using Telegram, Google Apps Script, Google Sheets, and Gemini. It is preserved as the predecessor to the LINE edition.
+
+🔗 [View the original Telegram project](https://github.com/seanlee-tw/ai-expense-tracker)
 
 ## Currently learning
 
